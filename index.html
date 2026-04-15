@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Amr Elnaggar — Architectural Designer. Adaptive reuse, spatial clarity, and materially grounded design.">
+  <title>Amr Elnaggar — Architectural Designer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!--
+  ┌─────────────────────────────────────────────────────────────┐
+  │  ASSET MAP — place images in assets/ with these filenames   │
+  │                                                             │
+  │  Mina El-Basal Textile Mill                                 │
+  │  ─────────────────────────                                  │
+  │  assets/mina-hero-render.jpg       Hero + project lead      │
+  │  assets/mina-concept-sketch.jpg    Concept / diagram        │
+  │  assets/mina-technical-section.jpg Technical section        │
+  │                                                             │
+  │  Lewes Geriatric Clinic                                     │
+  │  ──────────────────────                                     │
+  │  assets/lewes-exterior-render.jpg  Exterior render          │
+  │  assets/lewes-interior-render.jpg  Interior render          │
+  │  assets/lewes-material-sketch.jpg  Material study           │
+  │  assets/lewes-floor-plan.jpg       Ground floor plan        │
+  └─────────────────────────────────────────────────────────────┘
+-->
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <header class="nav" id="nav" role="banner">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__brand">Amr Elnaggar</a>
+      <nav aria-label="Site navigation">
+        <ul class="nav__list" role="list">
+          <li><a href="#work"      class="nav__link">Work</a></li>
+          <li><a href="#technical" class="nav__link">Technical</a></li>
+          <li><a href="#contact"   class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section class="hero" id="hero" aria-label="Introduction">
+    <div class="hero__layout">
+
+      <div class="hero__text">
+        <p class="label hero__label">Architectural Designer</p>
+        <h1 class="hero__name">Amr<br>Elnaggar</h1>
+        <p class="hero__intro">
+          Adaptive reuse, spatial clarity,<br>
+          and materially grounded design.
+        </p>
+        <a href="#work" class="hero__cta">
+          Selected Work
+          <span class="hero__arrow" aria-hidden="true">↓</span>
+        </a>
+      </div>
+
+      <div class="hero__visual" aria-hidden="true">
+        <!--
+          INSERT: assets/mina-hero-render.jpg
+          Mina El-Basal — main render; cropped centre as atmospheric hero image
+        -->
+        <img
+          src="assets/mina-hero-render.jpg"
+          alt="Mina El-Basal Textile Mill — spatial intervention"
+          class="hero__img"
+          loading="eager"
+        >
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SELECTED WORK
+       ============================================================ -->
+  <main id="work" aria-label="Selected work">
+
+    <div class="work__intro">
+      <span class="label">Selected Work</span>
+    </div>
+
+
+    <!-- ─── PROJECT 01 — MINA EL-BASAL TEXTILE MILL ─────────── -->
+    <article class="project" id="mina">
+
+      <div class="project__head">
+        <div class="project__num-col">
+          <span class="project__num" aria-hidden="true">01</span>
+        </div>
+        <div class="project__info">
+          <div class="project__tags">
+            <span class="label">Adaptive reuse</span><span class="tag-sep" aria-hidden="true">&thinsp;/&thinsp;</span>
+            <span class="label">Industrial heritage</span><span class="tag-sep" aria-hidden="true">&thinsp;/&thinsp;</span>
+            <span class="label">Alexandria, EG</span>
+          </div>
+          <h2 class="project__title">Mina El-Basal<br>Textile Mill</h2>
+          <p class="project__desc">
+            Adaptive reuse of a former cotton pressing warehouse into a textile mill, training centre, and public exhibition route. The intervention uses subtraction and circulation to reveal industrial scale while preserving operational clarity.
+          </p>
+        </div>
+      </div>
+
+      <!--  Lead image — full content width  -->
+      <div class="project__lead reveal">
+        <figure class="fig">
+          <!--
+            INSERT: assets/mina-hero-render.jpg
+            Primary render showing interior scale and circulation
+          -->
+          <img
+            src="assets/mina-hero-render.jpg"
+            alt="Mina El-Basal — interior showing industrial scale and public circulation route"
+            class="fig__img fig__img--wide"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+
+      <!--  Secondary: text + concept sketch  -->
+      <div class="project__pair reveal">
+        <div class="pair__text">
+          <p class="label pair__label">Spatial concept</p>
+          <p class="pair__body">
+            The void logic — subtracting mass to introduce light shafts and vertical movement — responds directly to the structural bay rhythm of the warehouse.
+          </p>
+        </div>
+        <figure class="fig pair__fig">
+          <!--
+            INSERT: assets/mina-concept-sketch.jpg
+            Concept sketch / spatial intervention diagram
+          -->
+          <img
+            src="assets/mina-concept-sketch.jpg"
+            alt="Mina El-Basal — concept sketch showing void logic and spatial intervention"
+            class="fig__img fig__img--tall"
+            loading="lazy"
+          >
+          <figcaption class="fig__caption">Concept / intervention diagram</figcaption>
+        </figure>
+      </div>
+
+    </article>
+
+
+    <!-- ─── PROJECT 02 — LEWES GERIATRIC CLINIC ─────────────── -->
+    <article class="project project--alt" id="lewes">
+
+      <div class="project__head project__head--alt">
+        <div class="project__info">
+          <div class="project__tags">
+            <span class="label">Retrofit</span><span class="tag-sep" aria-hidden="true">&thinsp;/&thinsp;</span>
+            <span class="label">Healthcare</span><span class="tag-sep" aria-hidden="true">&thinsp;/&thinsp;</span>
+            <span class="label">Lewes, UK</span>
+          </div>
+          <h2 class="project__title">Lewes<br>Geriatric Clinic</h2>
+          <p class="project__desc">
+            A retrofit healthcare proposal shaped around intuitive navigation, calm circulation, and materially grounded intervention. The scheme explores how spatial legibility and atmosphere can support a more humane clinical environment.
+          </p>
+        </div>
+        <div class="project__num-col project__num-col--right">
+          <span class="project__num" aria-hidden="true">02</span>
+        </div>
+      </div>
+
+      <!--  Lead image — exterior render  -->
+      <div class="project__lead reveal">
+        <figure class="fig">
+          <!--
+            INSERT: assets/lewes-exterior-render.jpg
+            Exterior render — primary image for Lewes project
+          -->
+          <img
+            src="assets/lewes-exterior-render.jpg"
+            alt="Lewes Geriatric Clinic — exterior render showing building within context"
+            class="fig__img fig__img--wide"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+
+      <!--  Three-part: interior render | material sketch + floor plan  -->
+      <div class="project__trio reveal">
+        <figure class="fig trio__main">
+          <!--
+            INSERT: assets/lewes-interior-render.jpg
+            Interior render showing circulation and material quality
+          -->
+          <img
+            src="assets/lewes-interior-render.jpg"
+            alt="Lewes Geriatric Clinic — interior showing circulation and material quality"
+            class="fig__img fig__img--portrait"
+            loading="lazy"
+          >
+          <figcaption class="fig__caption">Interior — circulation and material</figcaption>
+        </figure>
+
+        <div class="trio__stack">
+          <figure class="fig">
+            <!--
+              INSERT: assets/lewes-material-sketch.jpg
+              Material study sketch
+            -->
+            <img
+              src="assets/lewes-material-sketch.jpg"
+              alt="Lewes Geriatric Clinic — material study sketch"
+              class="fig__img fig__img--sub"
+              loading="lazy"
+            >
+            <figcaption class="fig__caption">Material study</figcaption>
+          </figure>
+          <figure class="fig">
+            <!--
+              INSERT: assets/lewes-floor-plan.jpg
+              Ground floor plan
+            -->
+            <img
+              src="assets/lewes-floor-plan.jpg"
+              alt="Lewes Geriatric Clinic — ground floor plan"
+              class="fig__img fig__img--sub"
+              loading="lazy"
+            >
+            <figcaption class="fig__caption">Ground floor plan</figcaption>
+          </figure>
+        </div>
+      </div>
+
+    </article>
+
+  </main>
+
+
+  <!-- ============================================================
+       TECHNICAL PROOF
+       ============================================================ -->
+  <section class="technical" id="technical" aria-label="Technical work">
+    <div class="technical__inner">
+
+      <div class="technical__head reveal">
+        <span class="label">Selected Technical Work</span>
+        <p class="technical__note">
+          Drawing-based resolution across section, structure, and material detail.
+        </p>
+      </div>
+
+      <div class="technical__body reveal">
+        <figure class="fig technical__fig">
+          <!--
+            INSERT: assets/mina-technical-section.jpg
+            Mina El-Basal — technical section drawing (full resolution)
+          -->
+          <img
+            src="assets/mina-technical-section.jpg"
+            alt="Mina El-Basal — technical section drawing showing structural and spatial resolution"
+            class="fig__img technical__img"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       CONTACT
+       ============================================================ -->
+  <section class="contact" id="contact" aria-label="Contact">
+    <div class="contact__inner">
+
+      <div class="contact__id reveal">
+        <p class="contact__name">Amr Elnaggar</p>
+        <p class="label contact__role">Architectural Designer</p>
+      </div>
+
+      <div class="contact__body reveal">
+        <p class="contact__invite">
+          For portfolio requests, opportunities,<br>
+          or collaborations — get in touch.
+        </p>
+        <a href="mailto:marioelnaggar@gmail.com" class="contact__email">
+          marioelnaggar@gmail.com
+        </a>
+        <!--
+          FUTURE LINKS — add here as needed, e.g.:
+          <div class="contact__links">
+            <a href="..." class="contact__link" target="_blank" rel="noopener noreferrer">CV</a>
+            <a href="..." class="contact__link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        -->
+        <div class="contact__links" aria-label="Additional contact options">
+          <!-- Reserved for CV, LinkedIn, etc. -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <span class="footer__name">Amr Elnaggar</span>
+      <span class="footer__year">© 2026</span>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
